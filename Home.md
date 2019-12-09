@@ -1,11 +1,13 @@
 1. nedelja:
- -Podesena scena
+ 
+-Podesena scena
 
  -Formirane kule i diskovi 
 
  -Podeseno osvetljenje
 
 2. nedelja:
+
   -Onkeyboard i timer funkcija
 
   -Pokrenute prve animacije premestanja diskova
