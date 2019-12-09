@@ -6,6 +6,8 @@
 
  -Podeseno osvetljenje
 
+Dalji plan je rad na animaciji.
+
 2. nedelja:
 
   -Onkeyboard i timer funkcija
